@@ -1,0 +1,133 @@
+/* Общие настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Основные настройки страницы */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #000000;
+    line-height: 1.6;
+}
+
+/* Шапка сайта */
+.header {
+    background-color: #9b2d30;
+    padding: 20px 40px;
+}
+
+.header__container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Логотип */
+.header__logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Список навигации */
+.navigation__list {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+/* Ссылки меню */
+.navigation__link {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Наведение мыши */
+.navigation__link:hover {
+    background-color: #000000;
+}
+
+/* Текущая страница */
+.navigation__link--active {
+    background-color: #f5e0e0;
+    color: #000000;
+    font-weight: bold;
+}
+
+/* Фокус с клавиатуры */
+.navigation__link:focus-visible,
+.header__logo:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* Нажатие на ссылку */
+.navigation__link:active {
+    background-color: #000000;
+    color: white;
+}
+
+/* Основная часть */
+.main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Разделы */
+.section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    scroll-margin-top: 20px;
+}
+
+/* Заголовки */
+.section__title {
+    color: #263b70;
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #9b2d30
+}
+
+/* Текст */
+.section__text {
+    font-size: 17px;
+}
+
+/* Подвал */
+.footer {
+    background-color: #9b2d30;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Адаптация для телефонов */
+max-width: 600px {
+    .header__container {
+        flex-direction: column;
+    }
+
+    .navigation__list {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header {
+        padding: 20px 15px;
+    }
+}

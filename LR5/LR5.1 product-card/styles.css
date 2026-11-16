@@ -1,0 +1,285 @@
+/* ===== Базовые настройки ===== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f5fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 30px 20px;
+}
+
+.main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.main__title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+/* ===== Скрытие элемента визуально ===== */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ===== Блок карточки ===== */
+
+.card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    max-width: 400px;
+    margin: 0 auto 35px;
+    transition: box-shadow 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* Наведение на карточку */
+
+.card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.16);
+    transform: translateY(-4px);
+}
+
+/* ===== Изображение ===== */
+
+.card__image-wrapper {
+    position: relative;
+    height: 250px;
+    background: #e0e0e0;
+}
+
+.card__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Декоративный значок */
+
+.card__badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #ff4757;
+    color: white;
+    padding: 5px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ===== Содержимое карточки ===== */
+
+.card__content {
+    padding: 22px;
+}
+
+.card__title {
+    font-size: 23px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.card__description {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.card__price {
+    margin-bottom: 20px;
+}
+
+.card__price-value {
+    font-size: 28px;
+    font-weight: bold;
+    color: #20a464;
+}
+
+/* ===== Кнопка ===== */
+
+.card__button {
+    margin-bottom: 15px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s,
+                transform 0.1s;
+}
+
+/* Модификатор кнопки */
+
+.button--primary {
+    background-color: #3742fa;
+    color: white;
+}
+
+/* Наведение */
+
+.button--primary:hover {
+    background-color: #2834d8;
+}
+
+/* Фокус */
+
+.button--primary:focus-visible {
+    outline: 3px solid #ffa502;
+    outline-offset: 3px;
+}
+
+/* Нажатие */
+
+.button--primary:active {
+    background-color: #1724b5;
+    transform: scale(0.98);
+}
+
+.button__icon {
+    font-size: 19px;
+}
+
+/* ===== Ссылка ===== */
+
+.link {
+    display: inline-block;
+    position: relative;
+    color: #3742fa;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.link:hover {
+    color: #1724b5;
+}
+
+.link:focus-visible {
+    outline: 3px solid #ffa502;
+    outline-offset: 3px;
+}
+
+.link:active {
+    color: #111a80;
+}
+
+/* Псевдоэлемент после ссылки */
+
+.link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 2px;
+    background-color: #3742fa;
+    transition: width 0.3s;
+}
+
+.link:hover::after {
+    width: 100%;
+}
+
+/* Псевдоэлемент перед ссылкой */
+
+.link::before {
+    content: "→ ";
+    opacity: 0;
+    display: inline-block;
+    transform: translateX(-5px);
+    transition: opacity 0.3s,
+                transform 0.3s;
+}
+
+.link:hover::before {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* ===== Дополнительная информация ===== */
+
+.product-info {
+    background: white;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.product-info__title {
+    color: #263b70;
+    margin-bottom: 12px;
+}
+
+/* ===== Адаптация ===== */
+
+max-width: 500px {
+    body {
+        padding: 15px;
+    }
+
+    .main__title {
+        font-size: 25px;
+    }
+
+    .card__content {
+        padding: 17px;
+    }
+}
+
+/* Уведомление о добавлении товара */
+
+.cart-message {
+    display: none;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto 20px;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.cart-message--visible {
+    display: block;
+}
+
+.card__content .cart-message {
+    display: none;
+    width: 100%;
+    text-align: center;
+    margin: 15px auto;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.card__content .cart-message--visible {
+    display: block;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Пример доступного навигационного меню">
+    <title>Доступная навигация</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="header__container">
+
+            <a href="#home" class="header__logo">
+                Мой сайт
+            </a>
+
+            <!-- Навигационное меню -->
+            <nav class="navigation"
+                 role="navigation"
+                 aria-label="Главное меню">
+
+                <ul class="navigation__list">
+
+                    <li class="navigation__item">
+                        <a href="#home"
+                           class="navigation__link navigation__link--active"
+                           aria-current="page">
+                            Главная
+                        </a>
+                    </li>
+
+                    <li class="navigation__item">
+                        <a href="#about"
+                           class="navigation__link">
+                            О нас
+                        </a>
+                    </li>
+
+                    <li class="navigation__item">
+                        <a href="#services"
+                           class="navigation__link">
+                            Услуги
+                        </a>
+                    </li>
+
+                    <li class="navigation__item">
+                        <a href="#contacts"
+                           class="navigation__link">
+                            Контакты
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Основное содержимое сайта -->
+    <main class="main">
+
+        <section class="section" id="home">
+            <h1 class="section__title">
+                Добро пожаловать на наш сайт!
+            </h1>
+
+            <p class="section__text">
+                Это пример веб-страницы с доступным
+                навигационным меню, созданным с использованием
+                HTML, CSS и ARIA-атрибутов.
+            </p>
+        </section>
+
+        <section class="section" id="about">
+            <h2 class="section__title">О нас</h2>
+
+            <p class="section__text">
+                Мы создаём удобные и доступные веб-сайты,
+                которыми могут пользоваться люди всех возрастов.
+		<p>С нашими работами вы можете ознакомится на <a href="https://github.com/Platinum184">GitHub</a>.</p>
+            </p>
+        </section>
+
+        <section class="section" id="services">
+            <h2 class="section__title">Услуги</h2>
+
+            <p class="section__text">
+                Разработка сайтов, создание интерфейсов
+                и оформление веб-страниц по вашим пожеланиям или образцам.
+            </p>
+        </section>
+
+        <section class="section" id="contacts">
+            <h2 class="section__title">Контакты</h2>
+
+            <p class="section__text">
+                Связаться с нами можно по электронной почте:
+                <a href="mailto:ignatowa.nastya2017@yandex.ru">ignatowa.nastya2017@yandex.ru</a>
+		<p>Или в <a href="https://vk.ru/aignatova200">ВКонтакте</a>.</p>
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <p class="footer__text">
+            © 2026 Мой сайт. Все права защищены.
+        </p>
+    </footer>
+
+</body>
+</html>
