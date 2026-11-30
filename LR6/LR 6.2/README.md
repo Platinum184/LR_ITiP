@@ -22,11 +22,11 @@ Flexbox, Grid и Mobile First».
 
 
 
-\- index.html — разметка страницы (БЭМ)
+- index.html — разметка страницы (БЭМ)
 
-\- css/style.css — стили (Mobile First, Grid + Flexbox)
+- css/style.css — стили (Mobile First, Grid + Flexbox)
 
-\- README.md — описание проекта
+- README.md — описание проекта
 
 
 
@@ -34,13 +34,12 @@ Flexbox, Grid и Mobile First».
 
 
 
-\- HTML5 (семантические теги: header, nav, aside, main, section, footer)
+- HTML5 (семантические теги: header, nav, aside, main, section, footer)
 
-\- CSS3: CSS Grid (grid-template-areas), Flexbox, CSS-переменные,
-
+- CSS3: CSS Grid (grid-template-areas), Flexbox, CSS-переменные,
 &#x20; медиазапросы, clamp(), анимация @keyframes
 
-\- Методология БЭМ
+- Методология БЭМ
 
 
 
@@ -48,21 +47,21 @@ Flexbox, Grid и Mobile First».
 
 
 
-\- Адаптивная сетка: на мобильных сайдбар превращается в нижнюю
+- Адаптивная сетка: на мобильных сайдбар превращается в нижнюю
 
 &#x20; навигацию, с 768px — боковая панель с иконками, с 1200px —
 
 &#x20; расширенный сайдбар с текстовыми пунктами
 
-\- Тёмная и светлая темы через CSS-переменные: палитра описана один
+- Тёмная и светлая темы через CSS-переменные: палитра описана один
 
 &#x20; раз, переключение — замена data-theme на html (готово к подключению
 
 &#x20; JavaScript в следующей работе)
 
-\- «Резиновая» типографика через clamp()
+- «Резиновая» типографика через clamp()
 
-\- Анимация появления секций без JavaScript
+- Анимация появления секций без JavaScript
 
 - Поддержка prefers-reduced-motion (уменьшение анимаций по настройкам
 
