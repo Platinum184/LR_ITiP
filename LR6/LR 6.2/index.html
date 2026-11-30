@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark"> <!-- Чтобы посмотреть светлую тему убрать data-theme="dark"-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Адаптивный интерфейс с темной и светлой темами">
+    <title>ThemeSpace — управление темами</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="page">
+    <div class="dashboard">
+
+        <!-- Шапка сайта -->
+        <header class="header">
+            <a href="#" class="header__logo">
+                Theme<span>Space</span>
+            </a>
+
+            <nav class="header__nav">
+                <a href="#home" class="header__link header__link--active">
+                    Главная
+                </a>
+                <a href="#themes" class="header__link">Темы</a>
+                <a href="#about" class="header__link">О проекте</a>
+            </nav>
+
+            <div class="header__profile">
+                <div class="header__avatar">АИ</div>
+                <span class="header__username">Анастасия Игнатова</span>
+            </div>
+        </header>
+
+        <!-- Боковая панель -->
+        <aside class="sidebar">
+            <p class="sidebar__heading">МЕНЮ</p>
+
+            <a href="#home" class="sidebar__item sidebar__item--active">
+                <span>⌂</span> Главная
+            </a>
+
+            <a href="#themes" class="sidebar__item">
+                <span>◐</span> Темы оформления
+            </a>
+
+            <a href="#settings" class="sidebar__item">
+                <span>⚙</span> Настройки
+            </a>
+
+            <a href="#about" class="sidebar__item">
+                <span>ⓘ</span> О проекте
+            </a>
+
+            <div class="sidebar__bottom">
+                <p>ThemeSpace v1.0</p>
+                <span>© 2026</span>
+            </div>
+        </aside>
+
+        <!-- Основная часть -->
+        <main class="main" id="home">
+
+            <section class="hero">
+                <div class="hero__content">
+                    <p class="hero__label">ПЕРСОНАЛИЗАЦИЯ ИНТЕРФЕЙСА</p>
+
+                    <h1 class="hero__title">
+                        Создай свою личную <span>тему</span>
+                    </h1>
+
+                    <p class="hero__description">
+                        Настраивай внешний вид интерфейса по своему вкусу.
+                        Эксперементируй с цветами и создавай своё комфортное рабочее место.
+                    </p>
+
+                    <a href="#themes" class="hero__button">
+                        Выбрать тему 
+                    </a>
+                </div>
+
+                <div class="hero__illustration">
+                    <div class="illustration">
+                        <div class="illustration__circle"></div>
+                        <div class="illustration__card">
+                            <div class="illustration__dots">
+                                <span>a</span>
+                                <span>b</span>
+                                <span>c</span>
+                            </div>
+                            <div class="illustration__line"></div>
+                            <div class="illustration__line illustration__line--short"></div>
+                            <div class="illustration__blocks">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Карточки преимуществ -->
+            <section class="features" id="about">
+                <article class="feature-card">
+                    <div class="feature-card__icon">🪄</div>
+                    <h2 class="feature-card__title">Персонализация</h2>
+                    <p class="feature-card__text">
+                        Настрой СВОЁ оформление интерфейса.
+		    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-card__icon">💯</div>
+                    <h2 class="feature-card__title">Быстрота</h2>
+                    <p class="feature-card__text">
+                        Удобная структура и простое управление внешним видом.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-card__icon">👁️‍🗨️</div>
+                    <h2 class="feature-card__title">Адаптивность</h2>
+                    <p class="feature-card__text">
+                        Интерфейс одинаково удобен на телефоне, планшете и ПК.
+                    </p>
+                </article>
+            </section>
+
+            <!-- Выбор темы -->
+            <section class="themes" id="themes">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-heading__label">ОФОРМЛЕНИЕ</p>
+                        <h2 class="section-heading__title">
+                            Доступные темы
+                        </h2>
+                    </div>
+                    <span class="section-heading__count">2 темы</span>
+                </div>
+
+                <div class="themes__grid">
+
+                    <article class="theme-card theme-card--light">
+                        <div class="theme-card__preview">
+                            <div class="theme-card__preview-header"></div>
+                            <div class="theme-card__preview-content">
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+
+                        <div class="theme-card__info">
+                            <div>
+                                <h3 class="theme-card__title">Светлая тема</h3>
+                                <p class="theme-card__description">
+                                    Аккуратность и минимализм
+                                </p>
+                            </div>
+                            <span class="theme-card__status">Light</span>
+                        </div>
+                    </article>
+
+                    <article class="theme-card theme-card--dark">
+                        <div class="theme-card__preview">
+                            <div class="theme-card__preview-header"></div>
+                            <div class="theme-card__preview-content">
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+
+                        <div class="theme-card__info">
+                            <div>
+                                <h3 class="theme-card__title">Тёмная тема</h3>
+                                <p class="theme-card__description">
+                                    Комфорт в ночное время
+                                </p>
+                            </div>
+                            <span class="theme-card__status">Dark</span>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- Настройки -->
+            <section class="settings" id="settings">
+                <h2 class="settings__title">Настройки интерфейса</h2>
+
+                <div class="settings__row">
+    			<div class="settings__info">
+        			<h3 class="settings__name">Выбор темы</h3>
+      	  			<p class="settings__desc">Возможность выбора оформления</p>
+    			</div>
+    			<span class="settings__value">Light / Dark</span>
+		</div>
+
+
+                <div class="settings__row">
+                    <div>
+                        <h3>Адаптивный дизайн</h3>
+                        <p>Поддержка различных устройств</p>
+                    </div>
+                    <span class="settings__value">Включено</span>
+		</div>
+            </section>
+
+            <footer class="footer">
+    		<p class="footer__text">© 2026 ThemeSpace. Лабораторная работа.</p>
+    		<p class="footer__meta">Создано с использованием HTML и CSS</p>
+	    </footer>
+
+        </main>
+    </div>
+</body>
+</html>
